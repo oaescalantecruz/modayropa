@@ -1477,6 +1477,40 @@
       "orderStatus": "Processing",
       "orderDate": "2026-12-23T00:42:19.895Z",
       "id": "Mb_PUcCfrBM"
+    },
+    {
+      "data": {
+        "emailAddress": "oaescalantec@outlook.es",
+        "firstName": "Jairo",
+        "lastName": "Escalante Pabon",
+        "company": "san juan",
+        "address": "CARRERA 136 A 144 50 CASA 156",
+        "apartment": "7-94",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Bogotá D.C.",
+        "postalCode": "111151",
+        "phone": "+573134731600",
+        "paymentType": "Nequi"
+      },
+      "products": [
+        {
+          "id": "14xsblack",
+          "image": "product image 14.jpg",
+          "title": "Jean Levi's clásico talla 30",
+          "category": "luxury-collection",
+          "price": 54900,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 5,
+          "stock": 500
+        }
+      ],
+      "subtotal": 54900,
+      "orderStatus": "Processing",
+      "orderDate": "24/12/2026",
+      "id": "7wenjCOBYOM"
     }
   ],
   "users": [
