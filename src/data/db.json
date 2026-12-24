@@ -1,0 +1,1523 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Gorra azul",
+      "image": "product image 1.jpg",
+      "category": "special-edition",
+      "price": 35000,
+      "popularity": 5,
+      "stock": 10
+    },
+    {
+      "id": "2",
+      "title": "Chaqueta de capota negra",
+      "image": "product image 2.jpg",
+      "category": "unique-collection",
+      "price": 41000,
+      "popularity": 4,
+      "stock": 20
+    },
+    {
+      "id": "3",
+      "title": "Chaqueta de jean",
+      "image": "product image 3.png",
+      "category": "summer-edition",
+      "price": 50000,
+      "popularity": 3,
+      "stock": 5
+    },
+    {
+      "id": "4",
+      "title": "Camibuso color amarillo",
+      "image": "product image 4.jpg",
+      "category": "unique-collection",
+      "price": 25000,
+      "popularity": 2,
+      "stock": 15
+    },
+    {
+      "id": "5",
+      "title": "Gorro de lana gris",
+      "image": "product image 5.jpg",
+      "category": "unique-collection",
+      "price": 22000,
+      "popularity": 1,
+      "stock": 0
+    },
+    {
+      "id": "6",
+      "title": "Botas Westland color café",
+      "image": "product image 6.jpg",
+      "category": "unique-collection",
+      "price": 48900,
+      "popularity": 20,
+      "stock": 20
+    },
+    {
+      "id": "7",
+      "title": "Bufanda en gris y negro",
+      "image": "product image 7.jpg",
+      "category": "summer-edition",
+      "price": 12500,
+      "popularity": 5,
+      "stock": 500
+    },
+    {
+      "id": "8",
+      "title": "Medias futboleras",
+      "image": "product image 8.jpg",
+      "category": "unique-collection",
+      "price": 10000,
+      "popularity": 5,
+      "stock": 500
+    },
+    {
+      "id": "9",
+      "title": "Chaqueta de capota usada",
+      "image": "product image 9.jpg",
+      "category": "summer-edition",
+      "price": 24000,
+      "popularity": 5,
+      "stock": 500
+    },
+    {
+      "id": "10",
+      "title": "Camisa manga larga",
+      "image": "product image 10.jpg",
+      "category": "unique-collection",
+      "price": 45000,
+      "popularity": 5,
+      "stock": 500
+    },
+    {
+      "id": "11",
+      "title": "Chaqueta azul oscuro",
+      "image": "product image 11.jpg",
+      "category": "summer-edition",
+      "price": 54000,
+      "popularity": 5,
+      "stock": 500
+    },
+    {
+      "id": "12",
+      "title": "Camisa manga larga talla M",
+      "image": "product image 12.jpg",
+      "category": "summer-edition",
+      "price": 24900,
+      "popularity": 5,
+      "stock": 500
+    },
+    {
+      "id": "13",
+      "title": "Camisa talla M",
+      "image": "product image 13.jpg",
+      "category": "special-edition",
+      "price": 34000,
+      "popularity": 5,
+      "stock": 500
+    },
+    {
+      "id": "14",
+      "title": "Jean Levi's clásico talla 30",
+      "image": "product image 14.jpg",
+      "category": "luxury-collection",
+      "price": 54900,
+      "popularity": 5,
+      "stock": 500
+    },
+    {
+      "id": "15",
+      "title": "Camisa Levi's",
+      "image": "product image 15.jpg",
+      "category": "special-edition",
+      "price": 34500,
+      "popularity": 5,
+      "stock": 500
+    },
+    {
+      "id": "16",
+      "title": "Maleta usada",
+      "image": "product image 16.jpg",
+      "category": "special-edition",
+      "price": 22900,
+      "popularity": 5,
+      "stock": 500
+    },
+    {
+      "id": "17",
+      "title": "Maleta",
+      "image": "product image 17.jpg",
+      "category": "special-edition",
+      "price": 14000,
+      "popularity": 5,
+      "stock": 500
+    },
+    {
+      "id": "18",
+      "title": "Billetera",
+      "image": "product image 18.jpg",
+      "category": "unique-collection",
+      "price": 15000,
+      "popularity": 5,
+      "stock": 500
+    }
+  ],
+  "orders": [
+    {
+      "data": {
+        "emailAddress": "bc22@gmail.com",
+        "firstName": "Bojan",
+        "lastName": "Cesnak",
+        "company": "BC",
+        "address": "B2",
+        "apartment": "123",
+        "city": "Belgrade",
+        "country": "United States",
+        "region": "Serbia",
+        "postalCode": "11080",
+        "phone": "06123123132",
+        "paymentType": "on",
+        "cardNumber": "12313212",
+        "nameOnCard": "123123",
+        "expirationDate": "123123",
+        "cvc": "12312"
+      },
+      "products": [
+        {
+          "id": "2xsblack",
+          "image": "product image 2.jpg",
+          "title": "Luxury Black Clothing",
+          "category": "luxury-collection",
+          "price": 1050,
+          "quantity": 3,
+          "size": "xs",
+          "color": "black",
+          "popularity": 4,
+          "stock": 20
+        }
+      ],
+      "subtotal": 3150,
+      "user": {
+        "email": "bc22@gmail.com",
+        "id": 2
+      },
+      "id": "1"
+    },
+    {
+      "data": {
+        "emailAddress": "bc22@gmail.com",
+        "firstName": "Bojan",
+        "lastName": "Cesnak",
+        "company": "asd",
+        "address": "asd",
+        "apartment": "123",
+        "city": "Belgrade",
+        "country": "United States",
+        "region": "123",
+        "postalCode": "123",
+        "phone": "123",
+        "paymentType": "on",
+        "cardNumber": "123",
+        "nameOnCard": "123",
+        "expirationDate": "123",
+        "cvc": "123"
+      },
+      "products": [
+        {
+          "id": "2xlblack",
+          "image": "product image 2.jpg",
+          "title": "Luxury Black Clothing",
+          "category": "luxury-collection",
+          "price": 1050,
+          "quantity": 3,
+          "size": "xl",
+          "color": "black",
+          "popularity": 4,
+          "stock": 20
+        }
+      ],
+      "subtotal": 3150,
+      "user": {
+        "email": "bc22@gmail.com",
+        "id": 2
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2024-08-31T06:54:38.482Z",
+      "id": "2"
+    },
+    {
+      "data": {
+        "emailAddress": "a@gmail.com",
+        "firstName": "Aca",
+        "lastName": "Kuzma",
+        "company": "Bojan Cesnak",
+        "address": "Marka Markovic 22",
+        "apartment": "123",
+        "city": "Belgrade",
+        "country": "United States",
+        "region": "Serbia",
+        "postalCode": "11080",
+        "phone": "06123123132",
+        "paymentType": "on",
+        "cardNumber": "123",
+        "nameOnCard": "123",
+        "expirationDate": "123",
+        "cvc": "123"
+      },
+      "products": [
+        {
+          "id": "1xlblack",
+          "image": "product image 1.jpg",
+          "title": "Luxury Dress",
+          "category": "special-edition",
+          "price": 3500,
+          "quantity": 1,
+          "size": "xl",
+          "color": "black",
+          "popularity": 5,
+          "stock": 10
+        },
+        {
+          "id": "4xlblack",
+          "image": "product image 4.jpg",
+          "title": "Special Brown Dress",
+          "category": "unique-collection",
+          "price": 2500,
+          "quantity": 1,
+          "size": "xl",
+          "color": "black",
+          "popularity": 2,
+          "stock": 15
+        }
+      ],
+      "subtotal": 6000,
+      "user": {
+        "email": "aleksandarkuzmanovic021@gmail.com",
+        "id": 1
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2024-08-31T07:01:32.959Z",
+      "id": "3"
+    },
+    {
+      "data": {
+        "emailAddress": "a@gmail.com",
+        "firstName": "Aca",
+        "lastName": "Kuzma",
+        "company": "123",
+        "address": "123",
+        "apartment": "123",
+        "city": "Belgrade",
+        "country": "United States",
+        "region": "Serbia",
+        "postalCode": "11080",
+        "phone": "123",
+        "paymentType": "on",
+        "cardNumber": "123",
+        "nameOnCard": "123",
+        "expirationDate": "123",
+        "cvc": "123"
+      },
+      "products": [
+        {
+          "id": "1xlblack",
+          "image": "product image 1.jpg",
+          "title": "Luxury Dress",
+          "category": "special-edition",
+          "price": 3500,
+          "quantity": 2,
+          "size": "xl",
+          "color": "black",
+          "popularity": 5,
+          "stock": 10
+        }
+      ],
+      "subtotal": 7000,
+      "user": {
+        "email": "aleksandarkuzmanovic021@gmail.com",
+        "id": 1
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2024-08-31T07:07:37.188Z",
+      "id": "4"
+    },
+    {
+      "data": {
+        "emailAddress": "bc22@gmail.com",
+        "firstName": "Bojan",
+        "lastName": "Cesnak",
+        "company": "Bojan Cesnak",
+        "address": "Marka Markovic 22",
+        "apartment": "123",
+        "city": "Belgrade",
+        "country": "United States",
+        "region": "Serbia",
+        "postalCode": "11080",
+        "phone": "06123123132",
+        "paymentType": "on",
+        "cardNumber": "123",
+        "nameOnCard": "123",
+        "expirationDate": "123",
+        "cvc": "123"
+      },
+      "products": [
+        {
+          "id": "6xlblack",
+          "image": "product image 6.jpg",
+          "title": "Super Luxury Dress",
+          "category": "luxury-collection",
+          "price": 8500,
+          "quantity": 1,
+          "size": "xl",
+          "color": "black",
+          "popularity": 20,
+          "stock": 20
+        },
+        {
+          "id": "5xlblack",
+          "image": "product image 5.jpg",
+          "title": "Special Luxury Dress",
+          "category": "unique-collection",
+          "price": 5200,
+          "quantity": 1,
+          "size": "xl",
+          "color": "black",
+          "popularity": 1,
+          "stock": 0
+        },
+        {
+          "id": "4xlblack",
+          "image": "product image 4.jpg",
+          "title": "Special Brown Dress",
+          "category": "unique-collection",
+          "price": 2500,
+          "quantity": 1,
+          "size": "xl",
+          "color": "black",
+          "popularity": 2,
+          "stock": 15
+        },
+        {
+          "id": "3xlblack",
+          "image": "product image 3.jpg",
+          "title": "Luxury Blue Dress",
+          "category": "summer-edition",
+          "price": 5000,
+          "quantity": 1,
+          "size": "xl",
+          "color": "black",
+          "popularity": 3,
+          "stock": 5
+        },
+        {
+          "id": "2xlblack",
+          "image": "product image 2.jpg",
+          "title": "Luxury Black Clothing",
+          "category": "luxury-collection",
+          "price": 1050,
+          "quantity": 1,
+          "size": "xl",
+          "color": "black",
+          "popularity": 4,
+          "stock": 20
+        },
+        {
+          "id": "1xlblack",
+          "image": "product image 1.jpg",
+          "title": "Luxury Dress",
+          "category": "special-edition",
+          "price": 3500,
+          "quantity": 1,
+          "size": "xl",
+          "color": "black",
+          "popularity": 5,
+          "stock": 10
+        }
+      ],
+      "subtotal": 25750,
+      "user": {
+        "email": "bc22@gmail.com",
+        "id": 2
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2024-08-31T07:12:42.805Z",
+      "id": "5"
+    },
+    {
+      "data": {
+        "emailAddress": "a@gmail.com",
+        "firstName": "Aca",
+        "lastName": "Cesnak",
+        "company": "Bojan Cesnak",
+        "address": "Marka Markovic 22",
+        "apartment": "123",
+        "city": "Belgrade",
+        "country": "United States",
+        "region": "Serbia",
+        "postalCode": "11080",
+        "phone": "06123123132",
+        "paymentType": "on",
+        "cardNumber": "123",
+        "nameOnCard": "321",
+        "expirationDate": "123",
+        "cvc": "321"
+      },
+      "products": [
+        {
+          "id": "2xlblack",
+          "image": "product image 2.jpg",
+          "title": "Luxury Black Clothing",
+          "category": "luxury-collection",
+          "price": 1050,
+          "quantity": 1,
+          "size": "xl",
+          "color": "black",
+          "popularity": 4,
+          "stock": 20
+        }
+      ],
+      "subtotal": 1050,
+      "orderStatus": "Processing",
+      "orderDate": "8/31/2024",
+      "id": "6"
+    },
+    {
+      "data": {
+        "emailAddress": "a@gmail.com",
+        "firstName": "Aca",
+        "lastName": "Cesnak",
+        "company": "Bojan Cesnak",
+        "address": "Marka Markovic 22",
+        "apartment": "123",
+        "city": "asd",
+        "country": "United States",
+        "region": "Serbia",
+        "postalCode": "11080",
+        "phone": "06123123132",
+        "paymentType": "on",
+        "cardNumber": "123",
+        "nameOnCard": "321",
+        "expirationDate": "123",
+        "cvc": "321"
+      },
+      "products": [
+        {
+          "id": "2xlblack",
+          "image": "product image 2.jpg",
+          "title": "Luxury Black Clothing",
+          "category": "luxury-collection",
+          "price": 1050,
+          "quantity": 1,
+          "size": "xl",
+          "color": "black",
+          "popularity": 4,
+          "stock": 20
+        }
+      ],
+      "subtotal": 1050,
+      "user": {
+        "email": "a@gmail.com",
+        "id": 3
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2024-08-31T07:47:13.076Z",
+      "id": "7"
+    },
+    {
+      "data": {
+        "emailAddress": "lebronjames@gmail.com",
+        "firstName": "Lebron",
+        "lastName": "James",
+        "company": "NBA",
+        "address": "NBA Street",
+        "apartment": "212",
+        "city": "Cleveland",
+        "country": "United States",
+        "region": "USA",
+        "postalCode": "1123012",
+        "phone": "123123",
+        "paymentType": "on",
+        "cardNumber": "123",
+        "nameOnCard": "123",
+        "expirationDate": "123",
+        "cvc": "123"
+      },
+      "products": [
+        {
+          "id": "2smblue",
+          "image": "product image 2.jpg",
+          "title": "Luxury Black Clothing",
+          "category": "luxury-collection",
+          "price": 1050,
+          "quantity": 3,
+          "size": "sm",
+          "color": "blue",
+          "popularity": 4,
+          "stock": 20
+        }
+      ],
+      "subtotal": 3150,
+      "user": {
+        "email": "lebronjames@gmail.com",
+        "id": 4
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2024-08-31T09:54:07.549Z",
+      "id": "8"
+    },
+    {
+      "id": "2a58",
+      "data": {
+        "emailAddress": "oaescruz@gmail.com",
+        "firstName": "Olman Amilcar",
+        "lastName": "Escalante Cruz",
+        "company": "VirTua Tienda Tecnológica",
+        "address": "Cra 136 A # 144 - 50",
+        "apartment": "156",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Bogotá D.C.",
+        "postalCode": "111151",
+        "phone": "+573128466754",
+        "paymentType": "on",
+        "cardNumber": "12345678910",
+        "nameOnCard": "Olman Escalante Cruz",
+        "expirationDate": "12/2026",
+        "cvc": "123"
+      },
+      "products": [
+        {
+          "id": "14xsblack",
+          "image": "product image 14.jpg",
+          "title": "Brown Premium T-shirt",
+          "category": "special-edition",
+          "price": 4500,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 5,
+          "stock": 500
+        }
+      ],
+      "subtotal": 4500,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-10-29T23:12:48.342Z"
+    },
+    {
+      "id": "1729",
+      "data": {
+        "emailAddress": "olmanescalante@gmail.com",
+        "firstName": "Olman",
+        "lastName": "Escalante Cruz",
+        "company": "80757681",
+        "address": "CARRERA 136 A # 144-50 CASA # 156",
+        "apartment": "1",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Soltero(a)",
+        "postalCode": "111151",
+        "phone": "+575082339",
+        "paymentType": "on",
+        "cardNumber": "1",
+        "nameOnCard": "Olman Escalante Cruz",
+        "expirationDate": "12/28",
+        "cvc": "123"
+      },
+      "products": [
+        {
+          "id": "2xsblack",
+          "image": "product image 2.jpg",
+          "title": "Luxury Black Clothing",
+          "category": "luxury-collection",
+          "price": 1050,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 4,
+          "stock": 20
+        }
+      ],
+      "subtotal": 1050,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-11-12T23:53:54.231Z"
+    },
+    {
+      "data": {
+        "emailAddress": "oaescruz@gmail.com",
+        "firstName": "Olman Amilcar",
+        "lastName": "Escalante Cruz",
+        "company": "VirTua Tienda Tecnológica",
+        "address": "Cra 136 A # 144 - 50",
+        "apartment": "156",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Bogotá D.C.",
+        "postalCode": "111151",
+        "phone": "+573128466754",
+        "paymentType": "on"
+      },
+      "products": [
+        {
+          "id": "6xsblack",
+          "image": "product image 6.jpg",
+          "title": "Botas Westland color café",
+          "category": "luxury-collection",
+          "price": 48900,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 20,
+          "stock": 20
+        }
+      ],
+      "subtotal": 48900,
+      "orderStatus": "Processing",
+      "orderDate": "9/12/2026",
+      "id": "y2R5hn1lNHg"
+    },
+    {
+      "data": {
+        "emailAddress": "oaescruz@gmail.com",
+        "firstName": "Olman Amilcar",
+        "lastName": "Escalante Cruz",
+        "company": "VirTua Tienda Tecnológica",
+        "address": "Cra 136 A # 144 - 50",
+        "apartment": "156",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Bogotá D.C.",
+        "postalCode": "111151",
+        "phone": "+573128466754",
+        "paymentType": "Efectivo | Cash"
+      },
+      "products": [
+        {
+          "id": "2xsblack",
+          "image": "product image 2.jpg",
+          "title": "Chaqueta de capota negra",
+          "category": "unique-collection",
+          "price": 41000,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 4,
+          "stock": 20
+        }
+      ],
+      "subtotal": 41000,
+      "orderStatus": "Processing",
+      "orderDate": "20/12/2026",
+      "id": "PHY_7oWwYGY"
+    },
+    {
+      "data": {
+        "emailAddress": "oaescruz@gmail.com",
+        "firstName": "Olman Amilcar",
+        "lastName": "Escalante Cruz",
+        "company": "VirTua Tienda Tecnológica",
+        "address": "Cra 136 A # 144 - 50",
+        "apartment": "156",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Bogotá D.C.",
+        "postalCode": "111151",
+        "phone": "+573128466754",
+        "paymentType": "Efectivo | Cash"
+      },
+      "products": [
+        {
+          "id": "1xsblack",
+          "image": "product image 1.jpg",
+          "title": "Gorra azul",
+          "category": "special-edition",
+          "price": 35000,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 5,
+          "stock": 10
+        }
+      ],
+      "subtotal": 35000,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-12-21T03:59:24.729Z",
+      "id": "eB2Ww6Pbg1o"
+    },
+    {
+      "data": {
+        "emailAddress": "oaescruz@gmail.com",
+        "firstName": "Olman Amilcar",
+        "lastName": "Escalante",
+        "company": "VirTua Tienda Tecnológica",
+        "address": "Cra 136 A # 144 - 50",
+        "apartment": "156",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Bogotá D.C.",
+        "postalCode": "111151",
+        "phone": "+573128466754",
+        "paymentType": "Efectivo | Cash"
+      },
+      "products": [
+        {
+          "id": "1xsblack",
+          "image": "product image 1.jpg",
+          "title": "Gorra azul",
+          "category": "special-edition",
+          "price": 35000,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 5,
+          "stock": 10
+        }
+      ],
+      "subtotal": 35000,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-12-21T04:07:45.870Z",
+      "id": "uUb4bQdqHIA"
+    },
+    {
+      "data": {
+        "emailAddress": "oaescruz@gmail.com",
+        "firstName": "Olman Amilcar",
+        "lastName": "Escalante Cruz",
+        "company": "VirTua Tienda Tecnológica",
+        "address": "Cra 136 A # 144 - 50",
+        "apartment": "156",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Bogotá D.C.",
+        "postalCode": "111151",
+        "phone": "+573128466754",
+        "paymentType": "Efectivo | Cash"
+      },
+      "products": [
+        {
+          "id": "2xsblack",
+          "image": "product image 2.jpg",
+          "title": "Chaqueta de capota negra",
+          "category": "unique-collection",
+          "price": 41000,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 4,
+          "stock": 20
+        }
+      ],
+      "subtotal": 41000,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-12-21T18:39:43.324Z",
+      "id": "L05YfVysGT8"
+    },
+    {
+      "data": {
+        "emailAddress": "oaescruz@gmail.com",
+        "firstName": "Olman Amilcar",
+        "lastName": "Escalante Cruz",
+        "company": "VirTua Tienda Tecnológica",
+        "address": "Cra 136 A # 144 - 50",
+        "apartment": "156",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Bogotá D.C.",
+        "postalCode": "111151",
+        "phone": "+573128466754",
+        "paymentType": "Efectivo | Cash"
+      },
+      "products": [
+        {
+          "id": "3xsblack",
+          "image": "product image 3.png",
+          "title": "Chaqueta de jean",
+          "category": "summer-edition",
+          "price": 50000,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 3,
+          "stock": 5
+        }
+      ],
+      "subtotal": 50000,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-12-21T18:42:13.170Z",
+      "id": "Tz3nDKe_7uw"
+    },
+    {
+      "data": {
+        "emailAddress": "oaescruz@gmail.com",
+        "firstName": "Olman Amilcar",
+        "lastName": "Escalante Cruz",
+        "company": "VirTua Tienda Tecnológica",
+        "address": "Cra 136 A # 144 - 50",
+        "apartment": "156",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Bogotá D.C.",
+        "postalCode": "111151",
+        "phone": "+573128466754",
+        "paymentType": "Efectivo | Cash"
+      },
+      "products": [
+        {
+          "id": "3xsblack",
+          "image": "product image 3.png",
+          "title": "Chaqueta de jean",
+          "category": "summer-edition",
+          "price": 50000,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 3,
+          "stock": 5
+        }
+      ],
+      "subtotal": 50000,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-12-21T18:43:51.884Z",
+      "id": "woO06SpD9D0"
+    },
+    {
+      "data": {
+        "emailAddress": "oaescruz@gmail.com",
+        "firstName": "Olman Amilcar",
+        "lastName": "Escalante Cruz",
+        "company": "VirTua Tienda Tecnológica",
+        "address": "Cra 136 A # 144 - 50",
+        "apartment": "156",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Bogotá D.C.",
+        "postalCode": "111151",
+        "phone": "+573128466754",
+        "paymentType": "Efectivo | Cash"
+      },
+      "products": [
+        {
+          "id": "3xsblack",
+          "image": "product image 3.png",
+          "title": "Chaqueta de jean",
+          "category": "summer-edition",
+          "price": 50000,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 3,
+          "stock": 5
+        }
+      ],
+      "subtotal": 50000,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-12-21T18:52:21.144Z",
+      "id": "eLeFd3iJqfA"
+    },
+    {
+      "data": {
+        "emailAddress": "oaescruz@gmail.com",
+        "firstName": "Olman Amilcar",
+        "lastName": "Escalante Cruz",
+        "company": "VirTua Tienda",
+        "address": "Cra 136 A # 144 - 50",
+        "apartment": "156",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Bogotá D.C.",
+        "postalCode": "111151",
+        "phone": "+573128466754",
+        "paymentType": "Efectivo | Cash"
+      },
+      "products": [
+        {
+          "id": "5xsblack",
+          "image": "product image 5.jpg",
+          "title": "Gorro de lana gris",
+          "category": "unique-collection",
+          "price": 22000,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 1,
+          "stock": 0
+        }
+      ],
+      "subtotal": 22000,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-12-21T19:03:02.294Z",
+      "id": "cuPL5a7gh7g"
+    },
+    {
+      "data": {
+        "emailAddress": "oaescruz@gmail.com",
+        "firstName": "Olman Amilcar",
+        "lastName": "Escalante Cruz",
+        "company": "VirTua Tienda Tecnológica",
+        "address": "Cra 136 A # 144 - 50",
+        "apartment": "156",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Bogotá D.C.",
+        "postalCode": "111151",
+        "phone": "+573128466754",
+        "paymentType": "Efectivo | Cash"
+      },
+      "products": [
+        {
+          "id": "5xsblack",
+          "image": "product image 5.jpg",
+          "title": "Gorro de lana gris",
+          "category": "unique-collection",
+          "price": 22000,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 1,
+          "stock": 0
+        }
+      ],
+      "subtotal": 22000,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-12-21T19:05:33.509Z",
+      "id": "IjXGWDHkE2E"
+    },
+    {
+      "data": {
+        "emailAddress": "olmanescalante@gmail.com",
+        "firstName": "Olman Amilcar",
+        "lastName": "Escalante Cruz",
+        "company": "VirTua Tienda Tecnológica",
+        "address": "Cra 136 A # 144 - 50",
+        "apartment": "156",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Bogotá D.C.",
+        "postalCode": "111151",
+        "phone": "+573128466754",
+        "paymentType": "Efectivo | Cash"
+      },
+      "products": [
+        {
+          "id": "5xsblack",
+          "image": "product image 5.jpg",
+          "title": "Gorro de lana gris",
+          "category": "unique-collection",
+          "price": 22000,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 1,
+          "stock": 0
+        }
+      ],
+      "subtotal": 22000,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-12-21T19:09:03.556Z",
+      "id": "pbiLUs7FLX4"
+    },
+    {
+      "data": {
+        "emailAddress": "olmanescalante@gmail.com",
+        "firstName": "Jairo",
+        "lastName": "Escalante Pabon",
+        "company": "cv san juan",
+        "address": "CARRERA 136 A 144 50 CASA 156",
+        "apartment": "156",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Union Libre",
+        "postalCode": "111151",
+        "phone": "+573134731600",
+        "paymentType": "Efectivo | Cash"
+      },
+      "products": [
+        {
+          "id": "5xsblack",
+          "image": "product image 5.jpg",
+          "title": "Gorro de lana gris",
+          "category": "unique-collection",
+          "price": 22000,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 1,
+          "stock": 0
+        }
+      ],
+      "subtotal": 22000,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-12-21T19:11:38.768Z",
+      "id": "n-eWZNUq4II"
+    },
+    {
+      "data": {
+        "emailAddress": "oaescruz@gmail.com",
+        "firstName": "Olman Amilcar",
+        "lastName": "Escalante Cruz",
+        "company": "VirTua Tienda Tecnológica",
+        "address": "Cra 136 A # 144 - 50",
+        "apartment": "156",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Bogotá D.C.",
+        "postalCode": "111151",
+        "phone": "+573128466754",
+        "paymentType": "Efectivo | Cash"
+      },
+      "products": [
+        {
+          "id": "4xsblack",
+          "image": "product image 4.jpg",
+          "title": "Camibuso color amarillo",
+          "category": "unique-collection",
+          "price": 25000,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 2,
+          "stock": 15
+        }
+      ],
+      "subtotal": 25000,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-12-21T21:21:36.210Z",
+      "id": "vnnvaxjSKys"
+    },
+    {
+      "data": {
+        "emailAddress": "oaescruz@gmail.com",
+        "firstName": "Olman Amilcar",
+        "lastName": "Escalante Cruz",
+        "company": "VirTua Tienda Tecnológica",
+        "address": "Cra 136 A # 144 - 50",
+        "apartment": "156",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Bogotá D.C.",
+        "postalCode": "111151",
+        "phone": "+573128466754",
+        "paymentType": "Efectivo | Cash"
+      },
+      "products": [
+        {
+          "id": "18xsblack",
+          "image": "product image 18.jpg",
+          "title": "Billetera",
+          "category": "unique-collection",
+          "price": 15000,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 5,
+          "stock": 500
+        }
+      ],
+      "subtotal": 15000,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-12-22T23:34:32.339Z",
+      "id": "V3hqioKxyWM"
+    },
+    {
+      "data": {
+        "emailAddress": "olmanescalante@gmail.com",
+        "firstName": "Olman",
+        "lastName": "Escalante Cruz",
+        "company": "80757681",
+        "address": "CARRERA 136 A # 144-50 CASA # 156",
+        "apartment": "156",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Soltero(a)",
+        "postalCode": "111151",
+        "phone": "+575082339",
+        "paymentType": "Efectivo | Cash"
+      },
+      "products": [
+        {
+          "id": "1xsblack",
+          "image": "product image 1.jpg",
+          "title": "Gorra azul",
+          "category": "special-edition",
+          "price": 35000,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 5,
+          "stock": 10
+        }
+      ],
+      "subtotal": 35000,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-12-22T23:41:05.626Z",
+      "id": "7EVdnO0yzZU"
+    },
+    {
+      "data": {
+        "emailAddress": "oaescruz@gmail.com",
+        "firstName": "Olman Amilcar",
+        "lastName": "Escalante Cruz",
+        "company": "VirTua Tienda Tecnológica",
+        "address": "Cra 136 A # 144 - 50",
+        "apartment": "156",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Bogotá D.C.",
+        "postalCode": "111151",
+        "phone": "+573128466754",
+        "paymentType": "Efectivo | Cash"
+      },
+      "products": [
+        {
+          "id": "1xsblack",
+          "image": "product image 1.jpg",
+          "title": "Gorra azul",
+          "category": "special-edition",
+          "price": 35000,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 5,
+          "stock": 10
+        }
+      ],
+      "subtotal": 35000,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-12-22T23:54:46.363Z",
+      "id": "YmVa8wV0d_w"
+    },
+    {
+      "data": {
+        "emailAddress": "olmanescalante@gmail.com",
+        "firstName": "Olman",
+        "lastName": "Escalante Cruz",
+        "company": "80757681",
+        "address": "CARRERA 136 A # 144-50 CASA # 156",
+        "apartment": "111",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Soltero(a)",
+        "postalCode": "111151",
+        "phone": "+575082339",
+        "paymentType": "Efectivo | Cash"
+      },
+      "products": [
+        {
+          "id": "4xsblack",
+          "image": "product image 4.jpg",
+          "title": "Camibuso color amarillo",
+          "category": "unique-collection",
+          "price": 25000,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 2,
+          "stock": 15
+        }
+      ],
+      "subtotal": 25000,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-12-23T00:24:39.461Z",
+      "id": "QGWvstx-Mno"
+    },
+    {
+      "data": {
+        "emailAddress": "olmanescalante@gmail.com",
+        "firstName": "Olman",
+        "lastName": "Escalante Cruz",
+        "company": "80757681",
+        "address": "CARRERA 136 A # 144-50 CASA # 156",
+        "apartment": "1112",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Soltero(a)",
+        "postalCode": "111151",
+        "phone": "+575082339",
+        "paymentType": "Efectivo | Cash"
+      },
+      "products": [
+        {
+          "id": "10xsblack",
+          "image": "product image 10.jpg",
+          "title": "Camisa manga larga",
+          "category": "unique-collection",
+          "price": 45000,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 5,
+          "stock": 500
+        }
+      ],
+      "subtotal": 45000,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-12-23T00:29:22.672Z",
+      "id": "acmFrrw8mSs"
+    },
+    {
+      "data": {
+        "emailAddress": "oaescalantec@outlook.es",
+        "firstName": "Olman Amilcar",
+        "lastName": "Escalante Cruz",
+        "company": "VirTua Tienda Tecnológica",
+        "address": "Cra 136 A # 144 - 50",
+        "apartment": "156",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Bogotá D.C.",
+        "postalCode": "1111519",
+        "phone": "+573128466754",
+        "paymentType": "Efectivo | Cash"
+      },
+      "products": [
+        {
+          "id": "10xsblack",
+          "image": "product image 10.jpg",
+          "title": "Camisa manga larga",
+          "category": "unique-collection",
+          "price": 45000,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 5,
+          "stock": 500
+        }
+      ],
+      "subtotal": 45000,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-12-23T00:33:38.487Z",
+      "id": "bw0Ayuji5BI"
+    },
+    {
+      "data": {
+        "emailAddress": "oaescalantec@outlook.es",
+        "firstName": "Jairo",
+        "lastName": "Escalante Pabon",
+        "company": "san juan",
+        "address": "CARRERA 136 A 144 50 CASA 156",
+        "apartment": "1",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Union Libre",
+        "postalCode": "111151",
+        "phone": "+573134731600",
+        "paymentType": "Efectivo | Cash"
+      },
+      "products": [
+        {
+          "id": "10xsblack",
+          "image": "product image 10.jpg",
+          "title": "Camisa manga larga",
+          "category": "unique-collection",
+          "price": 45000,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 5,
+          "stock": 500
+        }
+      ],
+      "subtotal": 45000,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-12-23T00:35:34.250Z",
+      "id": "7_7Zwp7jav0"
+    },
+    {
+      "data": {
+        "emailAddress": "oaescalantec@outlook.es",
+        "firstName": "Jairo",
+        "lastName": "Escalante Pabon",
+        "company": "sanjuan",
+        "address": "CARRERA 136 A 144 50 CASA 156",
+        "apartment": "794",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Bogotá D.C.",
+        "postalCode": "11111111111111",
+        "phone": "+573134731600",
+        "paymentType": "Efectivo | Cash"
+      },
+      "products": [
+        {
+          "id": "10xsblack",
+          "image": "product image 10.jpg",
+          "title": "Camisa manga larga",
+          "category": "unique-collection",
+          "price": 45000,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 5,
+          "stock": 500
+        }
+      ],
+      "subtotal": 45000,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-12-23T00:38:06.220Z",
+      "id": "DGij-zFtH5Q"
+    },
+    {
+      "data": {
+        "emailAddress": "oaescalantec@outlook.es",
+        "firstName": "Jairo",
+        "lastName": "Escalante Pabon",
+        "company": "San Juan",
+        "address": "CARRERA 136 A 144 50 CASA 156",
+        "apartment": "1",
+        "city": "Bogotá D.C.",
+        "country": "Colombia",
+        "region": "Bogotá D.C.",
+        "postalCode": "0000000000",
+        "phone": "+573134731600",
+        "paymentType": "Efectivo | Cash"
+      },
+      "products": [
+        {
+          "id": "3xsblack",
+          "image": "product image 3.png",
+          "title": "Chaqueta de jean",
+          "category": "summer-edition",
+          "price": 50000,
+          "quantity": 1,
+          "size": "xs",
+          "color": "black",
+          "popularity": 3,
+          "stock": 5
+        }
+      ],
+      "subtotal": 50000,
+      "user": {
+        "email": "oaescruz@gmail.com",
+        "id": "55d3"
+      },
+      "orderStatus": "Processing",
+      "orderDate": "2026-12-23T00:42:19.895Z",
+      "id": "Mb_PUcCfrBM"
+    }
+  ],
+  "users": [
+    {
+      "name": "Aleksandar",
+      "lastname": "Kuzmanovic",
+      "email": "aleksandarkuzmanovic021@gmail.com",
+      "password": "1233214321",
+      "id": "1"
+    },
+    {
+      "name": "Bojan",
+      "lastname": "Cesnak",
+      "email": "bc22@gmail.com",
+      "password": "123321",
+      "confirmPassword": "123321",
+      "id": "2"
+    },
+    {
+      "name": "A",
+      "lastname": "A",
+      "email": "a@gmail.com",
+      "password": "123321",
+      "confirmPassword": "123321",
+      "id": "3"
+    },
+    {
+      "name": "Lebron",
+      "lastname": "James",
+      "email": "lebronjames@gmail.com",
+      "password": "1233214321",
+      "confirmPassword": "1233214321",
+      "id": "4"
+    },
+    {
+      "name": "Olman",
+      "lastname": "Escalante",
+      "email": "oaescruz@gmail.com",
+      "password": "TM2LfZc-9-Ke$a",
+      "id": "55d3"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

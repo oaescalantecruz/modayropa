@@ -1,0 +1,6 @@
+allowBuilds:
+  '@openrouter/sdk': true
+  '@swc/core': true
+  esbuild: true
+  lmdb: true
+  msgpackr-extract: true
