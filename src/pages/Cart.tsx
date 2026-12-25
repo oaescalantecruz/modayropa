@@ -157,8 +157,13 @@ const Cart = () => {
               <div className="flex items-center justify-between border-t border-gray-200 pt-4">
                 <dt className="flex items-center text-sm text-gray-600">
                   <span>{line44}</span>
+<<<<<<< HEAD
                   <a
                     href="https://modayropa.vercel.app/notas/"
+=======
+                  <Link
+                    to={`/notas/`}
+>>>>>>> dc0bb37 (Actualización del sitio)
                     className="ml-2 flex-shrink-0 text-gray-400 hover:text-gray-500"
                   >
                     <span className="sr-only">
@@ -169,7 +174,7 @@ const Cart = () => {
                       className="h-5 w-5 text-secondaryBrown"
                       aria-hidden="true"
                     />
-                  </a>
+                  </Link>
                 </dt>
                 <dd className="text-sm font-medium text-gray-900">
                   ${subtotal === 0 ? 0 : 8000.0}
