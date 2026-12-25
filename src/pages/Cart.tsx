@@ -157,13 +157,8 @@ const Cart = () => {
               <div className="flex items-center justify-between border-t border-gray-200 pt-4">
                 <dt className="flex items-center text-sm text-gray-600">
                   <span>{line44}</span>
-<<<<<<< HEAD
-                  <a
-                    href="https://modayropa.vercel.app/notas/"
-=======
                   <Link
                     to={`/notas/`}
->>>>>>> dc0bb37 (Actualización del sitio)
                     className="ml-2 flex-shrink-0 text-gray-400 hover:text-gray-500"
                   >
                     <span className="sr-only">
