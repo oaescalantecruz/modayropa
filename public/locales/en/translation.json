@@ -133,6 +133,7 @@
     "line127": "Our store offers cash as an alternative payment method to facilitate purchases for our customers. Payments can be made through the methods enabled on the platform, which will be indicated during the purchase process. Transactions will be managed through authorized payment platforms or service providers. The store will not request bank passwords or confidential card codes via messages or calls. In case of fraud, unauthorized transaction, product not received, or a defective or different product than ordered, the consumer may request a payment reversal in accordance with the requirements and timeframes established by Colombian law",
     "line128": "Product removed from cart",
     "line129": "Please complete all fields",
-    "line130": "No valid mode has been selected"
+    "line130": "No valid mode has been selected",
+    "line131": "Please fill in all fields"
   }
 }

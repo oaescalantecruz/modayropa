@@ -19,7 +19,7 @@ const SidebarMenu = ({
   const navigate = useNavigate();
 
   const logout = () => {
-    toast.error("Sesión cerrada correctamente");
+    toast.error(line108);
     localStorage.removeItem("user");
     store.dispatch(setLoginStatus(false));
     navigate("/login");
@@ -43,6 +43,7 @@ const SidebarMenu = ({
   const line36 = t("detail.line36");
   const line37 = t("detail.line37");
   const line38 = t("detail.line38");
+  const line108 = t("detail.line108");
 
   return (
     <>

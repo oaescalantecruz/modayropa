@@ -77,6 +77,20 @@ const SingleProduct = () => {
     }
   };
 
+  const obtenerFechaEnDosDias = (): string => {
+    const fecha = new Date();
+    // Sumamos 2 días a la fecha actual
+    fecha.setDate(fecha.getDate() + 2);
+
+    // Formateamos la fecha (puedes cambiar 'es-CO' por el formato de tu preferencia)
+    return fecha.toLocaleDateString("es-CO", {
+      weekday: "long", // Ej: lunes
+      year: "numeric", // Ej: 2026
+      month: "long", // Ej: diciembre
+      day: "numeric", // Ej: 28
+    });
+  };
+
   return (
     <div className="max-w-screen-2xl mx-auto px-5 max-[400px]:px-3">
       <div className="grid grid-cols-3 gap-x-8 max-lg:grid-cols-1">
@@ -133,10 +147,15 @@ const SingleProduct = () => {
               }
             />
           </div>
+
           <div className="flex flex-col gap-3">
             <Button mode="brown" text="Add to cart" onClick={handleAddToCart} />
-            <p className="text-secondaryBrown text-sm text-right">{line100}</p>
+
+            <p className="text-secondaryBrown text-sm text-right">
+              {line100}: <strong>{obtenerFechaEnDosDias()}</strong>
+            </p>
           </div>
+
           <div>
             {/* drowdown items */}
             <Dropdown dropdownTitle={line101}>{line102}.</Dropdown>
@@ -171,4 +190,5 @@ const SingleProduct = () => {
     </div>
   );
 };
+
 export default SingleProduct;

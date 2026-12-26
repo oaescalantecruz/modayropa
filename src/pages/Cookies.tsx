@@ -9,8 +9,6 @@ const Cookies = () => {
   const line17 = t("detail.line17");
   const line117 = t("detail.line117");
 
-  //const { t } = useTranslation();
-  //const line64 = t("detail.line64");
   return (
     <div className="flex justify-center items-center gap-7 text-base max-sm:text-sm max-[350px]:flex-col max-[350px]:gap-5">
       <h1 className="text-5xl font-light text-center">{line17}</h1>
