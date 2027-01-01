@@ -19,14 +19,14 @@ const SocialMediaFooter = () => {
         <p className="text-base text-white font-light">{line23}:</p>
         <div className="flex gap-2 text-white">
           <a
-            href="https://www.facebook.com"
+            href="https://www.facebook.com/profile.php?id=61598428618059"
             target="_blank"
             rel="noopener noreferrer"
           >
             <FaFacebookF className="w-3" />
           </a>
           <a
-            href="https://www.instagram.com"
+            href="https://www.instagram.com/oaescruz/"
             target="_blank"
             rel="noopener noreferrer"
           >
